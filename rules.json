@@ -1,0 +1,562 @@
+{
+  "tileBlue_01": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    }
+  ],
+  "tileBlue_02": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    }
+  ],
+  "tileBlue_03": [
+    {
+      "up": 1,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 1,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_04": [
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_05": [
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right":0
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 1,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    },
+    { 
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    { 
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 0
+    }
+  ],
+  "tileBlue_06": [
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_07": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_26": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    }
+  ],
+  "tileBlue_27": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 1,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_13": [
+    {
+      "up": 1,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    },
+    {
+      "up": 1,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 1,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 1,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 0
+    }
+  ],
+  "tileBlue_14": [
+    {
+      "up": 1,
+      "down": 1,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_15": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 0,
+      "right": 1,
+      "diag_up_left": 0,
+      "diag_up_right": 1,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    }
+  ],
+  "tileBlue_16": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 0,
+      "diag_up_right": 0,
+      "diag_down_left": 1,
+      "diag_down_right": 0
+    },
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 0,
+      "diag_down_left": 0,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_19": [
+    {
+      "up": 0,
+      "down": 1,
+      "left": 0,
+      "right": 0,
+      "diag_up_left": 1,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    }
+  ],
+  "tileBlue_20": [
+    {
+      "up": 0,
+      "down": 0,
+      "left": 1,
+      "right": 1,
+      "diag_up_left": 1,
+      "diag_up_right": 1,
+      "diag_down_left": 1,
+      "diag_down_right": 1
+    }
+  ]
+}
