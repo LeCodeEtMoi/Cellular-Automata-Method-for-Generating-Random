@@ -1,0 +1,1 @@
+# Cellular-Automata-Method-for-Generating-Random
